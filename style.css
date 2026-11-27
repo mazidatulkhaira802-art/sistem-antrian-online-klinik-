@@ -1,0 +1,254 @@
+*{box-sizing:border-box}body{margin:0;background:#f4f7fc;color:#102447;font-family:Arial,Helvetica,sans-serif;font-size:15px}.topbar{height:auto;min-height:76px;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:12px max(4%,calc((100% - 1180px)/2));box-shadow:0 2px 12px #18345c12;gap:20px}.brand{display:flex;align-items:center;gap:10px;color:#102447;text-decoration:none}.brand b{display:block;font-size:20px}.brand small{display:block;font-size:11px;font-style:italic;color:#63718a;margin-top:3px}.logo{background:#2165bd;color:white;border-radius:50%;width:42px;height:42px;display:grid;place-items:center;font-size:27px}nav{display:flex;align-items:center;gap:24px;flex-wrap:wrap}nav a{color:#142849;text-decoration:none;font-weight:600}nav a:hover,a{color:#1764c0}.nav-btn,.btn{background:linear-gradient(110deg,#3986e4,#2464bb);color:#fff!important;border:0;border-radius:8px;padding:12px 22px;text-decoration:none;display:inline-block;font-weight:700;cursor:pointer}.container{max-width:1180px;margin:34px auto;padding:0 20px;min-height:70vh}.hero{background:linear-gradient(120deg,#e4efff,#f8fbff);border:1px solid #d3e2f7;border-radius:18px;display:flex;align-items:center;justify-content:space-between;padding:48px 7%;min-height:340px;overflow:hidden}.hero-copy{max-width:560px}.eyebrow{font-size:12px;font-weight:800;letter-spacing:2px;color:#2771ca}.hero h1{font-size:42px;line-height:1.12;margin:12px 0;color:#102447}.hero p{color:#455875;line-height:1.7;max-width:500px}.hero-art{width:300px;height:230px;border-radius:28px;background:linear-gradient(145deg,#b9d4fb,#e9f2ff);display:grid;place-items:center;position:relative}.medical-cross{font-size:120px;color:#fff;text-shadow:0 8px 22px #2464bb55}.doctor-emoji{position:absolute;right:20px;bottom:15px;background:#fff;border-radius:50%;width:75px;height:75px;display:grid;place-items:center;font-size:40px;box-shadow:0 8px 20px #18345c22}.art-note{position:absolute;left:15px;bottom:15px;background:#fff;padding:9px 13px;border-radius:10px;font-size:12px;font-weight:bold}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:22px 0 48px}.features div,.tile,.stat{background:#fff;border:1px solid #dce6f4;border-radius:12px;padding:20px;text-align:center}.features span{display:block;color:#286bc0;font-size:27px;margin-bottom:8px}.features b,.features small{display:block}.features small{color:#71809a;margin-top:5px}.section{margin:35px 0}.section h2{text-align:center}.center{text-align:center}.muted{color:#71809a}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:20px}.tile{text-decoration:none;color:#102447}.tile-icon{width:48px;height:48px;background:#e7f0ff;color:#2165bd;border-radius:14px;display:grid;place-items:center;font-size:25px;margin:auto}.tile p{color:#71809a;font-size:13px}.auth-card{background:#fff;border:1px solid #dbe5f3;border-radius:16px;padding:32px;max-width:440px;margin:40px auto;box-shadow:0 10px 35px #16365c0d}.auth-card h1{text-align:center;margin:0 0 8px}.auth-card form{margin-top:25px}.auth-card label,.form-wide label{display:block;font-weight:700;margin:14px 0 7px}input,select{width:100%;padding:12px 13px;border:1px solid #cbd7e8;border-radius:8px;background:#fff;color:#15294b;font:inherit;margin-bottom:8px}input:focus,select:focus{outline:2px solid #b6d3fb;border-color:#3986e4}.full{width:100%;text-align:center;margin-top:15px}.auth-card .center{margin-top:22px}.panel{background:#fff;border:1px solid #dce6f4;border-radius:14px;padding:28px;margin:24px 0;box-shadow:0 5px 20px #16365c08}.panel-head{text-align:center;background:#e8f1ff;border-radius:10px;padding:20px;margin:-4px -4px 24px}.panel-head h2{margin:0 0 6px}.panel-head p{margin:0;color:#61728d}.form-wide{max-width:620px;margin:0 auto}.info{background:#eaf2ff;border-radius:9px;padding:14px;margin:16px 0;color:#234b82;line-height:1.6}.checkmark{width:65px;height:65px;border-radius:50%;background:#168b8b;color:#fff;display:grid;place-items:center;font-size:42px;margin:0 auto 18px}.success-card{text-align:center}.queue-number{font-size:42px;font-weight:800;background:#e2edff;color:#1b477e;padding:15px;border-radius:10px;margin:16px 0}.status{background:#fff0db;color:#a65a00;padding:5px 10px;border-radius:20px;font-size:12px;font-weight:bold}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;margin:16px 0}th,td{padding:12px;text-align:left;border-bottom:1px solid #e1e8f2;white-space:nowrap}th{background:#eff5ff;color:#173963}tr:hover td{background:#fafcff}.admin-layout{display:grid;grid-template-columns:220px 1fr;gap:22px;background:#fff;border:1px solid #dce6f4;border-radius:14px;overflow:hidden}.sidebar{background:#173765;padding:22px 14px;color:white}.sidebar h2{font-size:18px;margin:0 0 25px}.sidebar a{display:block;padding:12px;color:white;text-decoration:none;border-radius:8px;margin:5px 0}.sidebar a:hover,.sidebar .active{background:#347ed4}.admin-main{padding:26px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:24px 0}.stat span,.stat small,.stat b{display:block}.stat span{font-size:28px}.stat small{color:#71809a;margin:8px}.stat b{font-size:30px}.filter,.doctor-form,.inline-form{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.filter input,.filter select,.doctor-form input,.doctor-form select{width:auto;min-width:140px}.inline-form select{width:auto;margin:0}.btn.small{padding:8px 12px;font-size:12px}.secondary{background:#e7effb;color:#1c4d87!important}.danger-link{color:#bd3131}.alert{padding:13px 16px;border-radius:9px;margin-bottom:18px}.error{background:#ffe8e8;color:#a32323}.success{background:#e3f8eb;color:#17683a}footer{text-align:center;padding:24px;color:#78869b;font-size:13px}.setup{display:grid;place-items:center;min-height:100vh}.setup .auth-card{margin:20px}@media(max-width:760px){.topbar{align-items:flex-start;flex-direction:column}nav{gap:12px}.hero{padding:30px 24px}.hero h1{font-size:32px}.hero-art{display:none}.features{grid-template-columns:1fr}.admin-layout{grid-template-columns:1fr}.sidebar{display:flex;flex-wrap:wrap;gap:4px}.sidebar h2{width:100%}.sidebar a{font-size:13px}.stats{grid-template-columns:1fr}.admin-main{padding:16px}.panel{padding:18px}.filter{align-items:stretch}.filter input,.filter button{width:100%}}@media print{.topbar,footer,.btn,.filter button,.sidebar{display:none!important}.container{max-width:none;margin:0}.panel{border:0;box-shadow:none}}
+
+/* =================================
+   DESAIN BARU KLINIK SEHAT 2026
+================================= */
+
+/* Tampilan dasar */
+body {
+    background: #f3f7fd;
+    color: #142b4f;
+    line-height: 1.6;
+}
+
+/* Header */
+.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    min-height: 82px;
+    border-bottom: 1px solid #e5edf8;
+}
+
+.brand {
+    transition: .3s;
+}
+
+.brand:hover {
+    transform: translateY(-2px);
+}
+
+.logo {
+    width: 48px;
+    height: 48px;
+    box-shadow: 0 5px 15px #2165bd35;
+}
+
+/* Navigasi */
+nav a {
+    transition: .25s;
+}
+
+nav a:hover {
+    color: #3986e4;
+    transform: translateY(-2px);
+}
+
+/* Semua tombol */
+.btn,
+.nav-btn {
+    transition: .25s;
+    box-shadow: 0 4px 10px #2165bd20;
+}
+
+.btn:hover,
+.nav-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 18px #2165bd35;
+    filter: brightness(1.05);
+}
+
+/* Beranda */
+.hero {
+    box-shadow: 0 12px 35px #18345c0a;
+    transition: .3s;
+}
+
+.hero h1 {
+    letter-spacing: -1.2px;
+}
+
+.hero-art {
+    box-shadow: 0 12px 30px #2165bd18;
+}
+
+/* Kartu fitur */
+.features div,
+.tile,
+.stat {
+    box-shadow: 0 5px 18px #18345c08;
+    transition: .25s;
+}
+
+.features div:hover,
+.tile:hover,
+.stat:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px #18345c15;
+    border-color: #b7d2f5;
+}
+
+/* Form login dan registrasi */
+.auth-card {
+    box-shadow: 0 15px 40px #18345c12;
+}
+
+.auth-card h1 {
+    color: #173765;
+}
+
+input,
+select {
+    transition: .2s;
+}
+
+input:focus,
+select:focus {
+    box-shadow: 0 0 0 4px #3986e420;
+}
+
+/* Panel */
+.panel {
+    box-shadow: 0 10px 30px #18345c08;
+}
+
+/* Nomor antrian */
+.queue-number {
+    font-size: 48px;
+    letter-spacing: 2px;
+    border: 1px solid #cbdcf7;
+}
+
+/* Tabel */
+table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    padding: 15px;
+    font-weight: 700;
+}
+
+td {
+    padding: 15px;
+}
+
+tr:hover td {
+    background: #f0f6ff;
+}
+
+/* Dashboard admin */
+.admin-layout {
+    box-shadow: 0 12px 35px #18345c12;
+}
+
+.sidebar {
+    background: linear-gradient(
+        180deg,
+        #193d70,
+        #102b50
+    );
+}
+
+.sidebar a {
+    transition: .25s;
+}
+
+.sidebar a:hover,
+.sidebar .active {
+    background: linear-gradient(
+        100deg,
+        #3986e4,
+        #2869bd
+    );
+    transform: translateX(3px);
+}
+
+.admin-main h1 {
+    color: #142b4f;
+}
+
+/* Kartu statistik */
+.stat {
+    border-radius: 14px;
+    padding: 24px;
+}
+
+.stat b {
+    color: #173765;
+}
+
+/* Notifikasi */
+.alert,
+.info {
+    border-radius: 12px;
+}
+
+/* Footer */
+footer {
+    color: #71809a;
+    padding: 30px 15px;
+}
+
+/* Animasi ringan */
+@keyframes muncul {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.panel,
+.auth-card,
+.hero,
+.admin-layout {
+    animation: muncul .4s ease;
+}
+
+/* Tampilan HP */
+@media(max-width:760px) {
+    .container {
+        padding: 0 12px;
+    }
+
+    .hero {
+        border-radius: 14px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .topbar {
+        padding: 14px 18px;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    .queue-number {
+        font-size: 36px;
+    }
+
+    .auth-card {
+        padding: 22px;
+    }
+}
+
+/* Mode cetak */
+@media print {
+    body {
+        background: white;
+    }
+
+    .panel,
+    .admin-layout {
+        box-shadow: none;
+    }
+}
